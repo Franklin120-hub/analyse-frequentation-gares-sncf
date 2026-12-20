@@ -67,6 +67,23 @@ Pour le notebook `notebooks/04_chiffres_rapport.ipynb`, lancer Jupyter depuis la
 └── requirements.txt
 ```
 
+## Visualisations
+
+### Évolution de la fréquentation nationale (2015-2024)
+![Évolution nationale](figures/fig1_evolution_nationale.png)
+
+### Top régions en 2024
+![Top régions 2024](figures/fig2_top_regions_2024.png)
+
+### Distribution des gares
+![Distribution des gares](figures/fig3_distribution_gares.png)
+
+### Impact du Covid-19
+![Impact Covid](figures/fig4_impact_covid.png)
+
+### Top 15 des gares en croissance
+![Top 15 croissance](figures/fig5_top15_croissance.png)
+
 ## Limites d’interprétation
 
 Les volumes sont annuels et peuvent inclure des extrapolations documentées par la source, notamment en Île-de-France. Le taux régional ne certifie pas la qualité des jointures UIC. Les comparaisons de baisse par UIC et de croissance par nom de gare ont des clés de regroupement différentes. Les baisses à zéro en 2024 nécessitent une vérification indépendante. Le projet est descriptif, dans un contexte fictif, sans coûts, capacité, données socio-économiques ni arbitrage budgétaire réel.

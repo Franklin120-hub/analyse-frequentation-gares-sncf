@@ -1,4 +1,4 @@
-# Analyse de la fréquentation des gares SNCF (2015–2024)
+﻿# Analyse de la fréquentation des gares SNCF (2015–2024)
 
 Projet individuel de Bachelor 2 Data & Business Intelligence de **Franklin Donald Tchinda Goula**, Nexa Digital School. Railia Conseil et la région cliente sont un contexte professionnel **fictif** ; il ne s’agit pas d’une étude commanditée ni d’une recommandation réelle d’investissement.
 

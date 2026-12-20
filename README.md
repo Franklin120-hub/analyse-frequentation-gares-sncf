@@ -84,6 +84,11 @@ Pour le notebook `notebooks/04_chiffres_rapport.ipynb`, lancer Jupyter depuis la
 ### Top 15 des gares en croissance
 ![Top 15 croissance](figures/fig5_top15_croissance.png)
 
+## Limites
+
+- Certaines gares affichent 0 voyageur en 2024 (-100 %) et un nom manquant : il s'agit probablement de gares fermées ou de lignes sans correspondance dans les données. Elles n'ont pas été exclues de l'analyse.
+- Les chiffres proviennent de l'exécution des scripts sur les données publiques SNCF (licence ODbL), non incluses dans le dépôt.
+
 ## Limites d’interprétation
 
 Les volumes sont annuels et peuvent inclure des extrapolations documentées par la source, notamment en Île-de-France. Le taux régional ne certifie pas la qualité des jointures UIC. Les comparaisons de baisse par UIC et de croissance par nom de gare ont des clés de regroupement différentes. Les baisses à zéro en 2024 nécessitent une vérification indépendante. Le projet est descriptif, dans un contexte fictif, sans coûts, capacité, données socio-économiques ni arbitrage budgétaire réel.
